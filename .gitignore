@@ -1,4 +1,14 @@
-/data
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+saved_models/
 *.pth
-*.pyc
-results/visual_outputs
+*.pt
+.vscode/
+.idea/
+.DS_Store
